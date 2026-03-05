@@ -1,0 +1,8 @@
+# data.yaml
+path: dataset         # Root folder of your dataset
+train: C:\Users\Admin\OneDrive\Desktop\Projects\Yolo_ObjectDetection_Training\Yolo_ObjectDetection_Training\dataset\train # Path to training images
+val: C:\Users\Admin\OneDrive\Desktop\Projects\Yolo_ObjectDetection_Training\Yolo_ObjectDetection_Training\dataset\val   # Path to validation images
+test: C:\Users\Admin\OneDrive\Desktop\Projects\Yolo_ObjectDetection_Training\Yolo_ObjectDetection_Training\dataset\test   # Path to test images
+
+names:
+ 0: cat # Class name for label 0
